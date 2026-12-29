@@ -7,8 +7,7 @@ My notes and hands-on labs as I learn to secure operational technology (OT) and 
 | # | Topic | Source | Status |
 |---|---|---|---|
 | 01 | [Introduction to OT/ICS](notes/01-intro-to-ot-ics.md) | TryHackMe | Done |
-| 02 | Notable OT/ICS cyberattacks | TryHackMe | Next |
-
+| 02 | [Notable OT/ICS cyberattacks](notes/02-notable-attacks.md) | TryHackMe | Done |
 ## Labs
 
 | # | Lab | Status |
